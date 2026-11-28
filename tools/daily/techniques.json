@@ -82,7 +82,8 @@
     "groups": {
       "Action 표현": ["Action Chunking", "Diffusion Policy", "Action Tokenization (FAST)"],
       "데이터": ["Teleoperation Data Collection", "Co-training"],
-      "Sim2Real·월드모델": ["Domain Randomization", "World Model (Dreamer)"]
+      "Sim2Real·월드모델": ["Domain Randomization", "World Model (Dreamer)"],
+      "State Estimation": ["Kalman Filter"]
     }
   }
 }
