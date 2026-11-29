@@ -1,6 +1,6 @@
 ---
 title: "🌫️ 생성모델"
-date: 2026-11-29
+date: 2026-11-30
 tags: [technique-category]
 ---
 
