@@ -25,7 +25,8 @@
     "groups": {
       "Diffusion": ["DDPM", "DDIM", "Score Matching", "Latent Diffusion", "Classifier-Free Guidance"],
       "Flow·Few-step": ["Flow Matching", "Rectified Flow", "Consistency Model", "Distribution Matching Distillation"],
-      "Discrete·Autoregressive": ["VQ-VAE", "Autoregressive Transformer"]
+      "Discrete·Autoregressive": ["VQ-VAE", "Autoregressive Transformer"],
+      "Variational Autoencoder": ["Variational Autoencoder"]
     }
   },
   "representation": {
