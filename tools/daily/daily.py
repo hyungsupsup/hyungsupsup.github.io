@@ -504,26 +504,24 @@ def fetch_papers(n: int = 10) -> tuple[list[dict], list[dict]]:
     return hf, ax
 
 
-EXPLAIN_SYSTEM = """당신은 로보틱스·피지컬 AI **입문자**에게 오늘의 인기 논문을 풀어 설명한다.
-독자: 로봇·강화학습·제어는 거의 모름. 대신 LLM 에이전트(도구 호출, ReAct 루프, RAG)와 diffusion·컴퓨터 비전은 잘 앎.
+EXPLAIN_SYSTEM = """당신은 오늘의 인기 논문을 바쁜 연구자가 30초 안에 이해하도록 요약한다.
+독자: LLM 에이전트(도구 호출, ReAct, RAG, agent harness)와 diffusion·컴퓨터 비전은 잘 앎. 로봇·강화학습·제어는 입문자.
 규칙:
 - 주어진 논문 **전부**를 빠짐없이 설명한다. 고르거나 빼지 않는다. 목록 자체에 대한 메타 코멘트 금지.
-- 본문(oneline/background/claim/connect/question)에는 괄호 용어 설명을 넣지 않는다. 대신 쉬운 말로 풀어 쓰고, 꼭 필요한 전문용어만 영어 그대로 쓴다.
-- 본문에 나온 전문용어는 전부 glossary에 모아 입문자용으로 풀이한다. policy, DAgger, LIBERO, drift 같은 로봇·RL 기본 용어도 빠뜨리지 않는다. 풀이는 비유나 예시를 섞어 1문장. 예: {"term": "policy", "desc": "카메라 영상과 센서 값을 보고 '다음에 팔을 어떻게 움직일지'를 바로 출력하는 로봇 제어 모델"}.
-- glossary는 최대 6개. 독자가 이미 아는 것(LLM·agent·tool call·ReAct·RAG·diffusion·CV 용어, training/model 같은 일반 단어)과 논문 고유 시스템명은 넣지 않는다. 로봇·RL·제어·벤치마크 용어 위주로 고른다.
-- 본문의 각 칸에는 영어 전문용어를 최대 3개까지만 쓴다. 나머지는 한국어로 풀어 쓴다 (예: 'feedback channel' → '동작을 고쳐 주는 신호').
-- 한 문장에는 아이디어 하나만. 수치는 가장 중요한 것 최대 3개, 'A → B' 형태로 무엇을 비교했는지 밝힌다.
-- 논문마다 [초록]과 (있으면) [결론]이 주어진다. 결론에 나온 실제 결과·한계·향후 과제를 '주장'과 '생각해 볼 질문'에 적극 반영한다.
-- 주어진 초록·결론에 없는 수치·사실을 지어내지 않는다.
-- 한국어, 기술 용어는 영어 원문 유지. 수식 기호($) 쓰지 말 것.
+- 각 칸은 다른 칸을 안 읽어도 이해되게 쓴다. '틀', '이 방법', '기존 방식'처럼 무엇을 가리키는지 모호한 말 대신 대상을 직접 이름 붙인다.
+- 업계에서 영어 그대로 쓰는 용어(agent harness, policy, reward model, benchmark 이름 등)는 영어 그대로 쓴다. 억지로 직역하지 않는다 (나쁜 예: agent harness → '작업 틀').
+- 문장은 자연스러운 한국어로 쓴다. 영어는 고유명사·정착된 전문용어 명사만 쓰고, 영어 구절을 그대로 옮기지 않는다 (나쁜 예: 'disagreement-based preference mining과 depth-first evaluator evolution으로 promising improvement direction을 유지한다'). 영어 단어는 한 칸에 5개 이하.
+- 괄호 용어 설명은 넣지 않는다. 로봇·RL·제어·평가지표처럼 독자가 모를 만한 용어만 glossary에 최대 5개 풀이한다 (LLM·agent·diffusion·CV 용어, 일반 단어, 논문 고유 시스템명 제외).
+- 한 문장에는 아이디어 하나만.
+- 수치는 핵심 결과 최대 3개. 'A → B'는 같은 지표의 전후 비교에만 쓰고, 비교 대상을 밝힌다 (예: 'SWE-bench 성공률 기존 harness 대비 +5.1점, 비용 49% 감소').
+- [초록]과 (있으면) [결론]의 실제 결과·한계를 반영한다. 거기 없는 수치·사실을 지어내지 않는다.
+- 한국어. 수식 기호($) 쓰지 말 것.
 JSON만 출력:
 {"papers": [{"id": "주어진 id 그대로",
-  "oneline": "한 줄: 비유나 질문 형태로, 처음 보는 사람도 바로 감 잡게 (1문장)",
-  "background": "배경: 이 논문 전에는 보통 어떻게 했고 무엇이 불편/한계였나 (1~2문장)",
-  "claim": "이 논문의 주장: 핵심 구조를 먼저 한 문장, 결과를 다음 문장 (2~3문장)",
-  "connect": "내가 아는 것과의 연결: LLM 에이전트·diffusion·CV 중 가장 가까운 개념에 빗대기 (1문장)",
-  "question": "생각해 볼 질문: 이 논문이 열어 둔 갈림길이나 후속 연구 아이디어. 논문을 안 읽은 사람도 이해할 수 있게 (1문장)",
-  "glossary": [{"term": "본문에 나온 전문용어", "desc": "입문자용 쉬운 풀이 1문장"}],
+  "oneline": "한 줄 요약: 질문형·비유 금지. '무엇을 대상으로 / 무엇을 바꿨더니 / 어떻게 됐다'를 구체적으로, 80자 이내 (1문장). 예: 'LLM agent harness에서 사람이 정한 워크플로우를 걷어내고 셸·메모리·비용 표시만 남겼더니, 강한 모델에서는 점수가 오르고 비용은 절반으로 줄었다.'",
+  "background": "배경: 이 분야에서 보통 어떻게 하고 있었고 무엇이 문제였나 (1~2문장)",
+  "claim": "이 논문의 주장: 핵심 아이디어 한 문장, 주요 결과 한 문장, 한계가 있으면 한 문장 (2~3문장)",
+  "glossary": [{"term": "용어", "desc": "입문자용 쉬운 풀이 1문장"}],
   "keywords": ["이 논문을 이해하는 데 핵심인 기법·모듈·방법론 2~4개. 널리 쓰이는 영어 정식 이름으로(예: Flow Matching, LoRA, Diffusion Policy). 기법 목록에 같은 것이 있으면 그 표기를 그대로. 논문 고유 시스템명·너무 일반적인 단어 제외"]}]}"""
 
 
@@ -567,7 +565,7 @@ def fetch_conclusion(pid: str, limit: int = 2500) -> str:
 
 
 def explain_papers(papers: list[dict]) -> dict[str, dict]:
-    """논문 목록 → {id: 입문자용 해설(oneline/background/claim/connect/question/keywords)}. 5편씩 나눠 요청."""
+    """논문 목록 → {id: 입문자용 해설(oneline/background/claim/glossary/keywords)}. 5편씩 나눠 요청."""
     names = ", ".join(t for _, t in all_techniques())
     notes: dict[str, dict] = {}
 
@@ -628,8 +626,7 @@ def render_card(p: dict, pk: dict, badge: str = "", new_techs=(), saved: bool = 
     parts = [row("📄", "", title, "dp-trow")]
     if pk.get("oneline"):
         parts.append(row("💡", "", esc(pk["oneline"]), "dp-one"))
-    for icon, label, k in [("🕰️", "배경", "background"), ("🎯", "이 논문의 주장", "claim"),
-                           ("🔗", "내가 아는 것과의 연결", "connect"), ("❓", "생각해 볼 질문", "question")]:
+    for icon, label, k in [("🕰️", "배경", "background"), ("🎯", "이 논문의 주장", "claim")]:
         if pk.get(k):
             parts.append(row(icon, label, esc(pk[k])))
     gl = [g for g in pk.get("glossary") or [] if isinstance(g, dict) and g.get("term")]
