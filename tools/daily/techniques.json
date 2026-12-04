@@ -72,8 +72,8 @@
       "모방학습": ["Behavior Cloning", "DAgger"],
       "강화학습": ["PPO", "Offline RL", "Group Relative Policy Optimization"],
       "선호 정렬": ["RLHF", "DPO"],
-      "학습 전략": ["Curriculum Learning", "Chain-of-Thought", "Teacher Forcing", "K-FAC", "Genetic Algorithm", "Supervised Fine-Tuning", "Self-Training", "Instruction Tuning"],
-      "불확실성 추정": ["Conformal Prediction"]
+      "학습 전략": ["Curriculum Learning", "Chain-of-Thought", "Teacher Forcing", "K-FAC", "Genetic Algorithm", "Supervised Fine-Tuning", "Self-Training", "Instruction Tuning", "Bayesian Optimization"],
+      "불확실성 추정": ["Conformal Prediction", "Gaussian Process"]
     }
   },
   "robotics": {
