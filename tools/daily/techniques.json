@@ -37,7 +37,7 @@
       "Vision-Language": ["CLIP", "SigLIP"],
       "Self-Supervised Vision": ["DINO", "DINOv2", "MAE", "Contrastive Learning (SimCLR)"],
       "Predictive": ["JEPA"],
-      "Dimensionality Reduction": ["Principal Component Analysis", "Partial Least Squares"],
+      "Dimensionality Reduction": ["Principal Component Analysis", "Partial Least Squares", "Singular Value Decomposition (SVD)"],
       "3D Representation": ["3D Gaussian Splatting", "MANO"]
     }
   },
