@@ -1,6 +1,6 @@
 ---
 title: 기법 사전
-date: 2026-12-07
+date: 2026-12-08
 tags: [index]
 ---
 
