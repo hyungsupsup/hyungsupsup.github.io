@@ -287,6 +287,24 @@ def next_technique() -> tuple[str, str] | None:
     return None
 
 
+def review_technique(day: dt.date) -> tuple[str, str] | None:
+    """새로 쓸 기법이 없을 때: 작성된 카드 중 데일리 '오늘의 기법'에 가장 오래 안 나온 것 (한 번도 안 나왔으면 우선)."""
+    last: dict[str, str] = {}
+    for f in sorted(DAILY_DIR.glob("*/*.md")):
+        if f.stem >= day.isoformat():
+            continue
+        m = re.search(r"## 🧩 오늘의 기법\n\*\*\[\[techniques/([^|\]]+)", f.read_text(encoding="utf-8"))
+        if m:
+            last[m.group(1)] = f.stem
+    done = [(cat, t) for cat, t in all_techniques() if (TECH_DIR / f"{slugify(t)}.md").exists()]
+    if not done:
+        return None
+    # 마지막 노출일이 같으면(예: 한 번도 안 나온 것들) 날짜로 섞어서 매일 다른 분야가 나오게
+    order = {t: i for i, (_, t) in enumerate(done)}
+    seed = day.toordinal()
+    return min(done, key=lambda ct: (last.get(slugify(ct[1]), ""), (order[ct[1]] * 7919 + seed) % len(done)))
+
+
 def card_summary(slug: str) -> str:
     p = TECH_DIR / f"{slug}.md"
     if not p.exists():
@@ -812,6 +830,10 @@ def run_daily(day: dt.date, push: bool, cards: int = 1) -> Path:
         p = make_card(tech_name, cat)
         one = re.search(r"^> (.*)$", p.read_text(encoding="utf-8"), re.M)
         tech_md = f"**[[techniques/{slugify(tech_name)}|{tech_name}]]** ({cat})\n\n> {one.group(1) if one else ''}"
+    elif rv := review_technique(day):  # 모든 카드가 작성됐으면 기존 카드를 순환 노출
+        cat, tech_name = rv
+        tech_md = (f"**[[techniques/{slugify(tech_name)}|{tech_name}]]** ({cat}) · 🔁 복습\n\n"
+                   f"> {card_summary(slugify(tech_name))}")
     write_tech_index()
 
     hf, ax = fetch_papers()
