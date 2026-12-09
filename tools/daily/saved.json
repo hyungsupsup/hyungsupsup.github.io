@@ -46,5 +46,44 @@
     "Streaming Inference"
    ]
   }
+ },
+ "2612.11222": {
+  "id": "2612.11222",
+  "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+  "abstract": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.",
+  "published": "2026-12-07",
+  "conclusion": "We presented SDM, a world model that turns real-world streets into programmable driving worlds. A server agent translates open-ended what-if requests into executable programs, while client agents respond to the events based on local observations in a simulation grounded in real-city data. A state- and street-conditioned video generator renders the simulated traffic from any vehicle at any time, while the Consensus Cache maintains consistent appearances across independently generated views. Experiments demonstrate improvements in visual fidelity, controllability, and what-if scenario execution over existing video generation models. By turning real streets into interactive driving environments, SDM enables the exploration of new traffic scenarios and their resulting interactions in real-world locations. Acknowledgement. We thank Jongchae Na, Hye Kyung Byun, ByoungSuk Ji, and Hyun Joon Cho for advising us on the use of the map data and its metadata. We are grateful for their support and collaboration. References [1] E. Alonso, A. Jelley, V. Micheli, A. Kanervisto, A. Storkey, T. Pearce, and F. Fleuret (2024) Diffusion for world modeling: visual details matter in Atari . In Advances in Neural Information Processing Systems , A. Globerson, L. Mackey, D. Belgrave, A. Fan, U. Paquet, J. Tomczak, and C. Zhang (Eds.) , Vol. 37 , pp. 58757–58791 . External Links: Document , Link Cited by: §2 . [2] Anthropic (2026) Introducing Claude Opus 5.5 . Note: https://www.anthropic.com/claude-opus-5-5 Cited by: Appendix A , §4.2 , §4.4 . [3] ASAM e.V. (2022) ASAM OpenSCENARIO XML: version 1.2.0 . Note: ASAM Standard External Links: Link Cited by: Appendix A , §4.4 . [4] S. Bai, Y. Cai, R. Chen, K. Chen, X. Chen, Z. Cheng, L. Deng, W. Ding, C. Gao, C. Ge, W. Ge, Z. Guo, Q. Huang, J. Huang, F. Huang, B. Hui, S. Jiang, Z. Li, M. Li, M. Li, K. Li, Z. Lin, J. Lin, X. Liu, J. Liu, C. Liu, Y. Liu, D. Liu, S. Liu, D. Lu, R. Luo, C. Lv, R. Men, L. Meng, X. Ren, X. Ren, S. Song, Y. Sun, J. Tang, J. Tu, J. Wan, P. Wang, P. Wang, Q. Wang, Y. Wang, T. Xie, Y. Xu, H. Xu, J. Xu, Z. Yang, M. Yang, J. Yang, A. Yang, B. Yu, F. Zhang, H. Zhang, X. Zhang, B. Zheng, H. Zhong, J. Zhou, F. Zhou, J. Zhou, Y. Zhu, and K. Zhu (2025) Qwen3-VL technical report . arXiv preprint arXiv:2511.21631 . Cited by: Appendix A . [5] P. J. Ball, J. Bauer, F. Belletti, B. Brownfield, A. Ephrat, S. Fruchter, A. Gupta, K. Holsheimer, A. Holynski, J. Hron, C. Kaplanis, M. Limont, M. McGill, Y. Oliveira, J. Parker-Holder",
+  "saved": "2026-12-09",
+  "folders": [
+   "Want to read"
+  ],
+  "note": {
+   "id": "2612.11222",
+   "oneline": "서울 도로 영상 생성에 신호·차량 시뮬레이션을 결합해 자연어 what-if를 실행하고 일관된 영상을 만든다.",
+   "background": "도시 세계 모델은 보통 거리뷰 영상으로 외관만 조건화해 신호 변화, 교통 흐름, 운전자 상호작용을 재현하지 못했다.",
+   "claim": "서울 도로 시뮬레이션과 영상 생성을 결합해 자연어 what-if 요청을 실행 가능한 교통 시나리오로 바꾼다. 서버 LLM 에이전트가 프로그램을 만들고 시뮬레이션 결과로 수정하며, Consensus Cache가 여러 차량 시점의 외관을 일치시킨다. 실험에서 기존 영상 생성 모델보다 시각 충실도, 제어 가능성, what-if 시나리오 실행이 개선됐다.",
+   "glossary": [
+    {
+     "term": "World Model",
+     "desc": "환경의 현재 상태와 규칙을 내부적으로 표현해 미래 상황을 예측하거나 생성하는 모델."
+    },
+    {
+     "term": "Traffic Simulation",
+     "desc": "차량, 신호, 도로 구조의 움직임을 규칙에 따라 계산해 가상 교통 상황을 만드는 과정."
+    },
+    {
+     "term": "Visual Fidelity",
+     "desc": "생성된 영상이 실제 영상처럼 선명하고 자연스러운 정도를 평가하는 지표."
+    },
+    {
+     "term": "Controllability",
+     "desc": "사용자가 원하는 조건이나 시나리오를 모델이 얼마나 정확히 따르는지 평가하는 지표."
+    }
+   ],
+   "keywords": [
+    "World Model (Dreamer)",
+    "Cross-Attention Conditioning"
+   ]
+  }
  }
 }
