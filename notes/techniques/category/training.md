@@ -1,6 +1,6 @@
 ---
 title: "🎓 학습 기법"
-date: 2026-12-13
+date: 2026-12-14
 tags: [technique-category]
 ---
 
