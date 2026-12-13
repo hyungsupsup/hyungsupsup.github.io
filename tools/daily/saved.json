@@ -85,5 +85,59 @@
     "Cross-Attention Conditioning"
    ]
   }
+ },
+ "2612.16349": {
+  "id": "2612.16349",
+  "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+  "abstract": "Sparse attention accelerates video diffusion transformers by computing softmax attention on a small subset of key blocks, but the attention on the remaining blocks is either discarded or approximated from the current queries and keys. We view attention as a mixture of regional outputs, which separates how much attention each region receives from how this attention is distributed within the region. In video models, this distribution is highly regular. Once normalized within each key frame, the spatial attention of each head follows a head-specific pattern that recurs across frames and inputs, and a per-head template calibrated offline reduces the conditional KL divergence by 66.3% relative to a uniform pattern. Building on this structure, we propose Frame Attention, which computes exact attention on routed blocks and reconstructs the remaining blocks at low cost from the calibrated templates, weighted by attention masses estimated from pooled queries and keys. We evaluate Frame Attention on Wan2.1-1.3B and LTX-Video and further scale it to the 33B-parameter MiniMax-H3. With about 10% exact attention, it generates the videos closest to those of dense attention and achieves the highest overall VBench scores among the sparse methods, while running 5.3$\\times$ faster than FlashAttention and 1.7$\\times$ faster end to end. Code is available at https://github.com/JusenD/FrameAttention",
+  "published": "2026-12-10",
+  "conclusion": "We presented Frame Attention, a sparse attention mechanism for video diffusion transformers that reconstructs, rather than discards, the attention outside the selected blocks. Building on the observation that the intra-frame spatial attention of each head recurs across frames and inputs, it reconstructs them at low cost from calibrated templates. On Wan and LTX-Video, it generates the videos closest to those of dense attention and achieves the highest overall VBench scores among the sparse methods, while running 5.3\\times faster than FlashAttention. We further scaled it to the 33B-parameter MiniMax-H3 and verified its effectiveness. Beyond deciding where to compute attention, the structure of video attention can thus also be used to approximate the attention that is not computed.",
+  "saved": "2026-12-14",
+  "folders": [
+   "Want to read"
+  ],
+  "note": {
+   "id": "2612.16349",
+   "oneline": "비디오 디퓨전 어텐션에서 버린 블록을 프레임 템플릿으로 복원하니 10%만 계산하고도 5.3배 빨랐다.",
+   "background": "비디오 디퓨전 모델의 sparse attention은 일부 키 블록만 정확히 계산하고 나머지를 버리거나 근사한다.",
+   "claim": "Frame Attention은 어텐션을 지역별 혼합으로 보고, 프레임 내 공간 어텐션이 헤드마다 반복된다는 성질을 이용한다. 나머지 블록은 오프라인 보정 템플릿과 추정된 어텐션 질량으로 복원한다. 주요 비디오 모델과 33B 모델에서 약 10%만 정확히 계산하고 FlashAttention보다 5.3배 빠르며 희소 방법 중 VBench가 가장 높다.",
+   "glossary": [
+    {
+     "term": "VBench",
+     "desc": "비디오 생성 품질을 여러 항목으로 점수화하는 벤치마크."
+    }
+   ],
+   "keywords": [
+    "Sparse Attention",
+    "Attention Reconstruction"
+   ]
+  }
+ },
+ "2612.15631": {
+  "id": "2612.15631",
+  "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+  "abstract": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+  "published": "2026-12-09",
+  "conclusion": "Qwen-SVG addresses the representational gap across vision, language, and audio by expressing all three entirely in code. Each code element has explicit semantics. A text element specifies the wording of a subtitle, a path traces an object’s contour, and a cosine coefficient sets the weight of a frequency component within an audio frame. With this shared representation, we formulate diverse multimodal tasks, including NaturalLanguage-to-CodeImage and NaturalLanguage-PixelImage-to-CodeVideo-CodeAudio, as instances of a single code generation problem. We believe this pure-code representation could form the basis of a new paradigm for unified multimodal understanding and generation.",
+  "saved": "2026-12-14",
+  "folders": [
+   "Want to read"
+  ],
+  "note": {
+   "id": "2612.15631",
+   "oneline": "언어·이미지·오디오 생성을 코드 하나로 통합하니, 9개 태스크에서 단일 코드 생성 문제로 풀렸다.",
+   "background": "멀티모달 모델은 보통 시각과 청각 신호를 latent로 압축한 뒤 언어와 정렬한다.",
+   "claim": "Qwen-SVG는 언어·이미지·오디오를 실행 가능한 코드로만 표현해 하나의 코드 생성 문제로 통합한다. 텍스트, 경로, 이동, 오디오 계수 같은 코드 요소가 각각 명시적 의미를 갖는다. 9개 태스크에서 단일 코드 생성 포맷으로 생성 가능성을 보였다.",
+   "glossary": [
+    {
+     "term": "MDCT",
+     "desc": "오디오 프레임을 주파수 성분으로 분해하는 변환."
+    }
+   ],
+   "keywords": [
+    "Code Generation",
+    "Multimodal Generation"
+   ]
+  }
  }
 }
