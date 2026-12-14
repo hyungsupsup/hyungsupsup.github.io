@@ -12,6 +12,6 @@ tags: [technique-category]
 <div class="mh-section"><span>Sim2Real·월드모델</span></div>
 <div class="tc-grid"><a class="tc-card internal" href="/techniques/domain-randomization"><h4>Domain Randomization</h4><p>시뮬레이터를 일부러 마구잡이로 흔들어 놓고 학습시켜서, 진짜 세상이 와도 '또 하나의 변형판'처럼 느껴지게 만드는 sim-to-real(시뮬레이션→실제 전이) 요령</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/world-model"><h4>World Model (Dreamer)</h4><p>로봇이 머릿속에 '세상의 축소판 시뮬레이터'를 만들어 두고, 그 안에서 상상으로 수없이 연습한 뒤 실제 행동을 결정하는 기법 (체스 두기 전에 머릿속으로 몇 수 앞을 그려보는 것)</p><span class="tc-badge">초안</span></a></div>
 <div class="mh-section"><span>State Estimation</span></div>
-<div class="tc-grid"><a class="tc-card internal" href="/techniques/kalman-filter"><h4>Kalman Filter</h4><p>Kalman Filter는 '예측한 위치'와 '센서로 본 위치'를 불확실성에 따라 적절히 섞어 현재 상태를 추정하는 필터다.</p><span class="tc-badge">초안</span></a></div>
+<div class="tc-grid"><a class="tc-card internal" href="/techniques/kalman-filter"><h4>Kalman Filter</h4><p>Kalman Filter는 '예측한 위치'와 '센서로 본 위치'를 불확실성에 따라 적절히 섞어 현재 상태를 추정하는 필터다.</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/bundle-adjustment"><h4>Bundle Adjustment</h4><p>여러 장의 사진(또는 여러 센서 관측)에서 '카메라 위치'와 '3D 점 위치'를 따로따로 믿지 않고, 둘을 동시에 조금씩 흔들어 보면서 모든 점이 모든 사진에 가장 잘 겹쳐 보이는 배치를 찾아내는 마지막 정리 작업</p><span class="tc-badge">초안</span></a></div>
 
 [[techniques/index|← 기법 사전 전체]]

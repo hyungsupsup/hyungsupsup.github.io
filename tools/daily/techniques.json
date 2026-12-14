@@ -38,7 +38,7 @@
       "Self-Supervised Vision": ["DINO", "DINOv2", "MAE", "Contrastive Learning (SimCLR)"],
       "Predictive": ["JEPA"],
       "Dimensionality Reduction": ["Principal Component Analysis", "Partial Least Squares", "Singular Value Decomposition (SVD)"],
-      "3D Representation": ["3D Gaussian Splatting", "MANO"]
+      "3D Representation": ["3D Gaussian Splatting", "MANO", "Structure-from-Motion"]
     }
   },
   "efficiency": {
@@ -84,7 +84,7 @@
       "Action 표현": ["Action Chunking", "Diffusion Policy", "Action Tokenization (FAST)"],
       "데이터": ["Teleoperation Data Collection", "Co-training"],
       "Sim2Real·월드모델": ["Domain Randomization", "World Model (Dreamer)"],
-      "State Estimation": ["Kalman Filter"]
+      "State Estimation": ["Kalman Filter", "Bundle Adjustment"]
     }
   }
 }
