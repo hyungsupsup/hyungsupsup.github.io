@@ -47,7 +47,7 @@
     "desc": "큰 모델을 적은 자원으로 학습·적응·배포하는 기법.",
     "groups": {
       "Parameter-Efficient Fine-Tuning": ["LoRA", "QLoRA", "Adapter", "Prefix Tuning"],
-      "압축·경량화": ["Knowledge Distillation", "Quantization", "Structured Pruning"],
+      "압축·경량화": ["Knowledge Distillation", "Quantization", "Structured Pruning", "Multi-Teacher Distillation"],
       "조건부 계산": ["Mixture of Experts"],
       "추론 가속": ["Speculative Decoding"],
       "Model Merging": ["Task Arithmetic"]
@@ -72,8 +72,8 @@
       "모방학습": ["Behavior Cloning", "DAgger"],
       "강화학습": ["PPO", "Offline RL", "Group Relative Policy Optimization"],
       "선호 정렬": ["RLHF", "DPO"],
-      "학습 전략": ["Curriculum Learning", "Chain-of-Thought", "Teacher Forcing", "K-FAC", "Genetic Algorithm", "Supervised Fine-Tuning", "Self-Training", "Instruction Tuning", "Bayesian Optimization", "Supervised Contrastive Learning"],
-      "불확실성 추정": ["Conformal Prediction", "Gaussian Process"]
+      "학습 전략": ["Curriculum Learning", "Chain-of-Thought", "Teacher Forcing", "K-FAC", "Genetic Algorithm", "Supervised Fine-Tuning", "Self-Training", "Instruction Tuning", "Bayesian Optimization", "Supervised Contrastive Learning", "CTC", "Entropy Regularization", "Few-Shot Prompting"],
+      "불확실성 추정": ["Conformal Prediction", "Gaussian Process", "GP-UCB"]
     }
   },
   "robotics": {
