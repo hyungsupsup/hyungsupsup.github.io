@@ -139,5 +139,50 @@
     "Multimodal Generation"
    ]
   }
+ },
+ "2612.23625": {
+  "id": "2612.23625",
+  "title": "Finding scientific opportunities for artificial intelligence",
+  "abstract": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
+  "published": "2026-12-15",
+  "conclusion": "Our findings suggest that a useful target for AI is often narrower than the scientific question that motivates the research. In our analysis of 24,349 question records across 24 fields, limited progress with AI often coexisted with substantial progress on the same question through other scientific methods. Even when the literature supported a specific role for AI, most proposed model outputs addressed a subgoal. For example, predicting fluid flow through fractures of known geometry could help quantify transport while leaving open how the fractures form and grow under load (Fig. E ). By linking proposed model outputs to unresolved parts of scientific questions, AI Science Navigator gives domain scientists and AI researchers a common basis for judging what a successful model would add to existing knowledge. Identifying a scientific target can also change what researchers consider a worthwhile first step. Previous work has linked AI adoption to a greater concentration of research on data-rich topics [ 6 ] . Starting from an unresolved scientific question allows researchers to ask which data would be worth collecting in the first place. Even among questions that met our AI readiness criteria, most research plans prioritized establishing missing conditions before model development. Building a dataset, defining a measurable objective, or designing a benchmark can therefore be a research objective in its own right. In our planning experiments, models given evidence specific to the question produced plans rated as more scientifically feasible and actionable. Across all six models, plans based on evidence from a different question received lower mean scores for first-experiment specificity than plans based on the question alone. For systems such as the AI Scientist and related research agents that generate ideas, plan studies, and conduct experiments [ 12 , 13 , 14 , 15 , 16 , 31 ] , AI Science Navigator could supply both scientific targets and the evidence needed to decide how to pursue them. Whether a scientific target warrants sustained investment depends on its importance to the field and its potential long-term impact, both of which require judgment from domain experts and the broader scientific community. Our blinded assessments in Earth science and neuroscience provided preliminary support for using the framework to screen questions for AI research readiness and prioritize targets for pilot studies. The extent to which these findings generalize across discip",
+  "saved": "2026-12-17",
+  "folders": [
+   "Want to read"
+  ],
+  "note": {
+   "id": "2612.23625",
+   "oneline": "24개 분야 24,349개 과학 질문에서 AI가 기여할 연구 기회를 찾는 AI Science Navigator를 만들었고, 질문별 근거를 받은 LLM 연구 계획이 더 높게 평가됐다.",
+   "background": "AI는 주로 이미 정해진 과제를 푸는 방식으로 과학에 기여해 왔고, 어디에 AI를 투입하면 과학 지식이 실제로 늘어날지 체계적으로 고르는 방법은 없었다.",
+   "claim": "AI Science Navigator는 과학 문헌에서 질문을 모아 AI 준비도와 진행 정도를 평가하고, 문헌 근거를 붙여 연구 계획을 세우게 한다. 24개 분야 24,349개 질문 중 AI 준비 기준을 통과하고 AI 진행이 적었던 5,261개 가운데 47.2%는 다른 과학 방법으로는 상당한 진전이 있었다. 질문별 근거를 받은 LLM 연구 계획이 더 실행 가능하고 구체적으로 평가됐지만, 지구과학·신경과학 blinded 평가는 예비적 수준이다.",
+   "glossary": [
+    {
+     "term": "AI readiness criteria",
+     "desc": "AI로 연구를 진행할 데이터·목표·검증 조건이 갖춰졌는지 판단하는 기준."
+    },
+    {
+     "term": "blinded assessment",
+     "desc": "평가자가 어떤 조건의 결과인지 모른 채 점수를 매기는 평가."
+    },
+    {
+     "term": "benchmark",
+     "desc": "여러 방법을 같은 조건에서 비교하려고 만든 표준 문제 세트."
+    },
+    {
+     "term": "research agent",
+     "desc": "아이디어 생성·연구 계획·실험 수행을 자동화하는 AI 시스템."
+    },
+    {
+     "term": "subgoal",
+     "desc": "하나의 큰 과학 질문을 이루는 작은 목표."
+    }
+   ],
+   "keywords": [
+    "Evidence-grounded planning",
+    "AI readiness screening",
+    "Research opportunity identification",
+    "Blinded expert assessment"
+   ]
+  }
  }
 }
