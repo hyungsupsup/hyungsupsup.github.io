@@ -25,7 +25,7 @@
     "groups": {
       "Diffusion": ["DDPM", "DDIM", "Score Matching", "Latent Diffusion", "Classifier-Free Guidance"],
       "Flow·Few-step": ["Flow Matching", "Rectified Flow", "Consistency Model", "Distribution Matching Distillation"],
-      "Discrete·Autoregressive": ["VQ-VAE", "Autoregressive Transformer"],
+      "Discrete·Autoregressive": ["VQ-VAE", "Autoregressive Transformer", "Vector Quantization"],
       "Variational Autoencoder": ["Variational Autoencoder"]
     }
   },
@@ -50,7 +50,8 @@
       "압축·경량화": ["Knowledge Distillation", "Quantization", "Structured Pruning", "Multi-Teacher Distillation"],
       "조건부 계산": ["Mixture of Experts"],
       "추론 가속": ["Speculative Decoding"],
-      "Model Merging": ["Task Arithmetic"]
+      "Model Merging": ["Task Arithmetic"],
+      "분산 학습": ["Sequence Parallelism"]
     }
   },
   "architecture": {

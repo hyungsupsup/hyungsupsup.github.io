@@ -1,6 +1,6 @@
 ---
 title: "🧱 아키텍처 모듈"
-date: 2026-12-17
+date: 2026-12-18
 tags: [technique-category]
 ---
 
