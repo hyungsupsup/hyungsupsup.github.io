@@ -1,6 +1,6 @@
 ---
 title: "🎓 학습 기법"
-date: 2026-12-18
+date: 2026-12-19
 tags: [technique-category]
 ---
 
@@ -8,7 +8,7 @@ tags: [technique-category]
 <div class="mh-section"><span>모방학습</span></div>
 <div class="tc-grid"><a class="tc-card internal" href="/techniques/behavior-cloning"><h4>Behavior Cloning</h4><p>전문가가 운전하는 모습을 옆에서 지켜보고 '이 상황에선 이렇게 움직이더라'를 통째로 외워서 따라 하는 학습법 — 즉 로봇판 '보고 배우기(모방 학습)'의 가장 기본형.</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/dagger"><h4>DAgger</h4><p>DAgger는 학생이 직접 문제를 풀어보고, 틀린 부분만 선생님이 답을 알려주며 오답노트를 계속 쌓아가는 모방학습 기법이다.</p><span class="tc-badge">초안</span></a></div>
 <div class="mh-section"><span>강화학습</span></div>
-<div class="tc-grid"><a class="tc-card internal" href="/techniques/ppo"><h4>PPO</h4><p>정책(policy, 상황을 보고 행동을 고르는 규칙)을 업데이트하되 '한 번에 너무 멀리 가지 않도록 목줄을 채우는' 강화학습 기법 — 새 정책이 옛 정책에서 크게 벗어나면 이득을 잘라버린다.</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/offline-rl"><h4>Offline RL</h4><p>로봇이 직접 부딪히며 배우지 않고, 과거에 쌓인 로그 데이터만으로 '어떤 행동이 좋은지'를 배우는 학습법</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/group-relative-policy-optimization"><h4>Group Relative Policy Optimization</h4><p>같은 문제에 대한 여러 답을 한꺼번에 뽑아 서로 비교해 '이 답이 평균보다 얼마나 좋은가'로만 학습하는 PPO의 가벼운 변형.</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/reinforcement-learning-with-verifiable-rewards"><h4>Reinforcement Learning with Verifiable Rewards</h4><p>정답을 기계적으로 채점할 수 있는 문제(수학·코딩 등)로만 보상을 주고 강화학습을 돌려, 모델이 스스로 '생각하는 법'을 익히게 하는 학습법.</p><span class="tc-badge">초안</span></a></div>
+<div class="tc-grid"><a class="tc-card internal" href="/techniques/ppo"><h4>PPO</h4><p>정책(policy, 상황을 보고 행동을 고르는 규칙)을 업데이트하되 '한 번에 너무 멀리 가지 않도록 목줄을 채우는' 강화학습 기법 — 새 정책이 옛 정책에서 크게 벗어나면 이득을 잘라버린다.</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/offline-rl"><h4>Offline RL</h4><p>로봇이 직접 부딪히며 배우지 않고, 과거에 쌓인 로그 데이터만으로 '어떤 행동이 좋은지'를 배우는 학습법</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/group-relative-policy-optimization"><h4>Group Relative Policy Optimization</h4><p>같은 문제에 대한 여러 답을 한꺼번에 뽑아 서로 비교해 '이 답이 평균보다 얼마나 좋은가'로만 학습하는 PPO의 가벼운 변형.</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/reinforcement-learning-with-verifiable-rewards"><h4>Reinforcement Learning with Verifiable Rewards</h4><p>정답을 기계적으로 채점할 수 있는 문제(수학·코딩 등)로만 보상을 주고 강화학습을 돌려, 모델이 스스로 '생각하는 법'을 익히게 하는 학습법.</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/importance-sampling"><h4>Importance Sampling</h4><p>원하는 분포에서 직접 뽑기 어려울 때, 뽑기 쉬운 분포에서 대신 뽑고 '확률 비율 가중치'로 보정해서 원하는 분포의 평균을 추정하는 기법</p><span class="tc-badge">초안</span></a></div>
 <div class="mh-section"><span>선호 정렬</span></div>
 <div class="tc-grid"><a class="tc-card internal" href="/techniques/rlhf"><h4>RLHF</h4><p>사람이 '이 답이 더 좋아'라고 순위를 매기면, AI가 그 취향을 점수처럼 배워 더 좋은 답을 고르게 하는 학습법</p><span class="tc-badge">초안</span></a><a class="tc-card internal" href="/techniques/dpo"><h4>DPO</h4><p>DPO는 사람 선호 쌍을 보고 보상 모델 없이 바로 '더 좋은 답' 쪽으로 확률을 조정하는 학습법이다.</p><span class="tc-badge">초안</span></a></div>
 <div class="mh-section"><span>학습 전략</span></div>

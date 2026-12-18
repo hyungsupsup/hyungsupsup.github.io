@@ -36,7 +36,7 @@
     "groups": {
       "Vision-Language": ["CLIP", "SigLIP"],
       "Self-Supervised Vision": ["DINO", "DINOv2", "MAE", "Contrastive Learning (SimCLR)"],
-      "Predictive": ["JEPA"],
+      "Predictive": ["JEPA", "W2V-BERT 2.0"],
       "Dimensionality Reduction": ["Principal Component Analysis", "Partial Least Squares", "Singular Value Decomposition (SVD)"],
       "3D Representation": ["3D Gaussian Splatting", "MANO", "Structure-from-Motion"]
     }
@@ -71,7 +71,7 @@
     "desc": "모방학습, 강화학습, 선호 학습. 정책을 어떻게 가르치는가.",
     "groups": {
       "모방학습": ["Behavior Cloning", "DAgger"],
-      "강화학습": ["PPO", "Offline RL", "Group Relative Policy Optimization", "Reinforcement Learning with Verifiable Rewards"],
+      "강화학습": ["PPO", "Offline RL", "Group Relative Policy Optimization", "Reinforcement Learning with Verifiable Rewards", "Importance Sampling"],
       "선호 정렬": ["RLHF", "DPO"],
       "학습 전략": ["Curriculum Learning", "Chain-of-Thought", "Teacher Forcing", "K-FAC", "Genetic Algorithm", "Supervised Fine-Tuning", "Self-Training", "Instruction Tuning", "Bayesian Optimization", "Supervised Contrastive Learning", "CTC", "Entropy Regularization", "Few-Shot Prompting"],
       "불확실성 추정": ["Conformal Prediction", "Gaussian Process", "GP-UCB"]
