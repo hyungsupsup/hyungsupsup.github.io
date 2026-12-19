@@ -1,6 +1,6 @@
 ---
 title: "👁️ 표현학습"
-date: 2026-12-19
+date: 2026-12-20
 tags: [technique-category]
 ---
 
