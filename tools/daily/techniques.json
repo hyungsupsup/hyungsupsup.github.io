@@ -49,7 +49,7 @@
       "Parameter-Efficient Fine-Tuning": ["LoRA", "QLoRA", "Adapter", "Prefix Tuning"],
       "압축·경량화": ["Knowledge Distillation", "Quantization", "Structured Pruning", "Multi-Teacher Distillation"],
       "조건부 계산": ["Mixture of Experts"],
-      "추론 가속": ["Speculative Decoding"],
+      "추론 가속": ["Speculative Decoding", "CUDA Graph"],
       "Model Merging": ["Task Arithmetic"],
       "분산 학습": ["Sequence Parallelism"]
     }
@@ -59,7 +59,7 @@
     "emoji": "🧱",
     "desc": "모델을 조립하는 기본 블록과 조건 주입 방법.",
     "groups": {
-      "백본": ["Transformer", "ViT", "DiT", "U-Net", "ResNet", "Looped Transformer", "Graph Neural Network"],
+      "백본": ["Transformer", "ViT", "DiT", "U-Net", "ResNet", "Looped Transformer", "Graph Neural Network", "Vision-Language-Action Model (VLA)"],
       "조건 주입·연결": ["FiLM", "Perceiver", "Q-Former"],
       "정규화": ["Layer Normalization"],
       "Convolution": ["Causal Convolution"]

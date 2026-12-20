@@ -1,6 +1,6 @@
 ---
 title: "🐍 시퀀스 대안"
-date: 2026-12-20
+date: 2026-12-21
 tags: [technique-category]
 ---
 
