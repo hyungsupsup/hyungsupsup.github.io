@@ -1,6 +1,6 @@
 ---
 title: "⚡ 효율화·적응"
-date: 2026-12-21
+date: 2026-12-22
 tags: [technique-category]
 ---
 
