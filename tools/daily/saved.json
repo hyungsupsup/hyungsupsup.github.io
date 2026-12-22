@@ -184,5 +184,46 @@
     "Blinded expert assessment"
    ]
   }
+ },
+ "2612.18102": {
+  "id": "2612.18102",
+  "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+  "abstract": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
+  "published": "2026-12-11",
+  "conclusion": "We presented CyberPlayground , a benchmark of 178 blind, repository-level audit tasks with 501 vulnerabilities synthesized in 90 real open-source projects. Project-grounded synthesis keeps these vulnerabilities close to real CVEs and lets us control project scale, vulnerability characteristics, and agent configuration. The benchmark remains challenging for 9 frontier models: the strongest verifies 61.7% of the vulnerabilities, and 20.2% are verified by no model. Our analysis traces the misses to exploration that does not scale with codebase size, identification that fails on code already read, and audits that stop after early findings, with a further drop on web vulnerabilities that give no crash signal. These bottlenecks point to exploration, identification, and exhaustiveness as the path to stronger auditing agents, ahead of larger budgets. As models improve, we expect vulnerability synthesis to improve with them and plan to keep CyberPlayground evolving.",
+  "saved": "2026-12-23",
+  "folders": [
+   "Want to read"
+  ],
+  "note": {
+   "id": "2612.18102",
+   "oneline": "오픈소스 90개 프로젝트에 501개 취약점을 합성한 감사 benchmark에서 최강 모델도 61.7%만 찾았고 20.2%는 아무도 못 찾았다.",
+   "background": "LLM agent로 저장소를 감사하는 연구는 늘었지만, 알려진 CVE로 평가하면 사전학습 오염 위험이 있고 기존 합성 데이터는 현실성이 떨어졌다. 또 결과만 채점하는 설계라 어떤 모델이 더 잘 찾는지는 보여도 왜 놓치는지는 알려주지 못했다.",
+   "claim": "실제 오픈소스 프로젝트를 기반으로 취약점을 새로 합성하고 현실성을 검증해, 취약점의 위치·패턴·공존 관계를 조절할 수 있는 178개 감사 과제 benchmark를 만들었다. 9개 frontier 모델을 평가한 결과 최강 모델의 verified recall이 61.7%에 그쳤고 20.2%의 취약점은 어떤 모델도 검증하지 못했다. 분석 결과 실패 원인은 코드베이스 크기에 비례하지 않는 탐색, 이미 읽은 코드에서의 식별 실패, 조기 종료였고, crash signal이 없는 웹 취약점에서 점수가 더 떨어졌다.",
+   "glossary": [
+    {
+     "term": "verified recall",
+     "desc": "에이전트가 찾아낸 취약점 중 실제로 취약점임이 검증된 것의 비율."
+    },
+    {
+     "term": "CVE",
+     "desc": "공개된 실제 소프트웨어 취약점에 부여되는 표준 식별 번호."
+    },
+    {
+     "term": "blind audit",
+     "desc": "정답 취약점을 알려주지 않고 저장소 전체를 감사하게 하는 과제 형식."
+    },
+    {
+     "term": "crash signal",
+     "desc": "프로그램이 비정상 종료되는지 여부처럼 취약점 존재를 알려주는 실행 단서."
+    }
+   ],
+   "keywords": [
+    "LLM Agent",
+    "Repository-Level Auditing",
+    "Vulnerability Synthesis",
+    "Benchmark"
+   ]
+  }
  }
 }
