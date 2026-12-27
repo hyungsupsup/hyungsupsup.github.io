@@ -1,6 +1,6 @@
 ---
 title: 카테고리
-date: 2026-12-25
+date: 2026-12-28
 tags: [index]
 ---
 

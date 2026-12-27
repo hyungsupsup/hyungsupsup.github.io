@@ -1,6 +1,6 @@
 ---
 title: "🎯 Attention·시퀀스"
-date: 2026-12-25
+date: 2026-12-28
 tags: [technique-category]
 ---
 
