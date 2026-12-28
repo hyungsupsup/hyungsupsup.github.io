@@ -1,6 +1,6 @@
 ---
 title: "🧱 아키텍처 모듈"
-date: 2026-12-28
+date: 2026-12-29
 tags: [technique-category]
 ---
 
@@ -13,5 +13,7 @@ tags: [technique-category]
 <div class="tc-grid"><a class="tc-card internal" href="/techniques/layer-normalization"><h4>Layer Normalization</h4><p>한 샘플(또는 한 토큰) 안의 특징 값들을 평균 0, 표준편차 1로 고르게 맞춰 주는 '자동 볼륨 노멀라이저'</p><span class="tc-badge">초안</span></a></div>
 <div class="mh-section"><span>Convolution</span></div>
 <div class="tc-grid"><a class="tc-card internal" href="/techniques/causal-convolution"><h4>Causal Convolution</h4><p>미래를 몰래 보지 않고 과거와 현재만 참고하는 1D 컨볼루션(입력 시퀀스에 작은 필터를 밀어 붙여 가중합을 계산하는 연산)입니다.</p><span class="tc-badge">초안</span></a></div>
+<div class="mh-section"><span>디코더·헤드</span></div>
+<div class="tc-grid"><a class="tc-card internal" href="/techniques/dpt-head"><h4>DPT Head</h4><p>ViT가 잘라낸 '패치 토큰 조각'들을 원래 위치의 2D 지도로 다시 펼쳐 끼워 맞추고, 여러 층의 조각을 겹쳐가며 픽셀마다 깊이·분할 값을 찍어내는 디코더 헤드.</p><span class="tc-badge">초안</span></a></div>
 
 [[techniques/index|← 기법 사전 전체]]
