@@ -5,7 +5,7 @@
     "desc": "Transformer의 심장. attention 연산과 이를 길고 빠르게 만드는 방법들.",
     "groups": {
       "기본 연산": ["Scaled Dot-Product Attention", "Multi-Head Attention", "Cross-Attention Conditioning"],
-      "효율화": ["Flash Attention", "Sparse Attention", "Linear Attention", "Sliding Window Attention", "Dilated Attention", "Grouped-Query Attention", "Multi-Head Latent Attention (MLA)"],
+      "효율화": ["Flash Attention", "Sparse Attention", "Linear Attention", "Sliding Window Attention", "Dilated Attention", "Grouped-Query Attention", "Multi-Head Latent Attention (MLA)", "Online Softmax"],
       "위치·캐시": ["RoPE", "KV Cache"]
     }
   },
@@ -75,7 +75,7 @@
       "강화학습": ["PPO", "Offline RL", "Group Relative Policy Optimization", "Reinforcement Learning with Verifiable Rewards", "Importance Sampling", "MAPPO", "Policy Mirror Descent", "Thompson Sampling"],
       "선호 정렬": ["RLHF", "DPO"],
       "학습 전략": ["Curriculum Learning", "Chain-of-Thought", "Teacher Forcing", "K-FAC", "Genetic Algorithm", "Supervised Fine-Tuning", "Self-Training", "Instruction Tuning", "Bayesian Optimization", "Supervised Contrastive Learning", "CTC", "Entropy Regularization", "Few-Shot Prompting", "Backpropagation Through Time", "Multi-Token Prediction", "Muon", "Nesterov Momentum", "Polyak Averaging", "Rejection Sampling", "On-Policy Distillation"],
-      "불확실성 추정": ["Conformal Prediction", "Gaussian Process", "GP-UCB"]
+      "불확실성 추정": ["Conformal Prediction", "Gaussian Process", "GP-UCB", "Gaussian Mixture Model"]
     }
   },
   "robotics": {
