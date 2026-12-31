@@ -23,7 +23,7 @@
     "emoji": "🌫️",
     "desc": "Diffusion, Flow Matching, 자기회귀. 로봇 정책과 월드모델의 생성 엔진.",
     "groups": {
-      "Diffusion": ["DDPM", "DDIM", "Score Matching", "Latent Diffusion", "Classifier-Free Guidance"],
+      "Diffusion": ["DDPM", "DDIM", "Score Matching", "Latent Diffusion", "Classifier-Free Guidance", "Stable Video Diffusion"],
       "Flow·Few-step": ["Flow Matching", "Rectified Flow", "Consistency Model", "Distribution Matching Distillation"],
       "Discrete·Autoregressive": ["VQ-VAE", "Autoregressive Transformer", "Vector Quantization", "Masked Diffusion Model"],
       "Variational Autoencoder": ["Variational Autoencoder"]
@@ -74,7 +74,7 @@
       "모방학습": ["Behavior Cloning", "DAgger"],
       "강화학습": ["PPO", "Offline RL", "Group Relative Policy Optimization", "Reinforcement Learning with Verifiable Rewards", "Importance Sampling", "MAPPO", "Policy Mirror Descent", "Thompson Sampling"],
       "선호 정렬": ["RLHF", "DPO"],
-      "학습 전략": ["Curriculum Learning", "Chain-of-Thought", "Teacher Forcing", "K-FAC", "Genetic Algorithm", "Supervised Fine-Tuning", "Self-Training", "Instruction Tuning", "Bayesian Optimization", "Supervised Contrastive Learning", "CTC", "Entropy Regularization", "Few-Shot Prompting", "Backpropagation Through Time", "Multi-Token Prediction", "Muon", "Nesterov Momentum", "Polyak Averaging", "Rejection Sampling", "On-Policy Distillation"],
+      "학습 전략": ["Curriculum Learning", "Chain-of-Thought", "Teacher Forcing", "K-FAC", "Genetic Algorithm", "Supervised Fine-Tuning", "Self-Training", "Instruction Tuning", "Bayesian Optimization", "Supervised Contrastive Learning", "CTC", "Entropy Regularization", "Few-Shot Prompting", "Backpropagation Through Time", "Multi-Token Prediction", "Muon", "Nesterov Momentum", "Polyak Averaging", "Rejection Sampling", "On-Policy Distillation", "Self-Distillation"],
       "불확실성 추정": ["Conformal Prediction", "Gaussian Process", "GP-UCB", "Gaussian Mixture Model"]
     }
   },
